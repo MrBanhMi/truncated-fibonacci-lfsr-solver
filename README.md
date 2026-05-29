@@ -338,6 +338,8 @@ Use this helper before collecting hints. It tells you which `r` and `t` will be 
 | `margin` | `int` | No | Extra amount added to the Gaussian-heuristic base when `r` and `t` are omitted. |
 | `verbose` | `bool` | No | Prints the selected parameters and the required output count. |
 
+Example:
+
 ```python
 params = estimate_lattice_parameters(
     n=24,
@@ -369,6 +371,8 @@ Use this when both `m` and the feedback coefficients are known.
 | `bkz_block` | `int` | No | BKZ block size when `reduction` contains `"bkz"`. |
 | `bkz_timeout` | `float`, `int`, or `None` | No | Timeout in seconds for each isolated BKZ call. |
 | `verbose` | `bool` | No | Controls progress logs. |
+
+Example:
 
 ```python
 result = solve_case_i_from_outputs(
@@ -411,6 +415,8 @@ Use this when `m` is known but the feedback coefficients are unknown.
 | `start_index` | `int` | No | Original sequence index of `outputs[0]`. |
 | `verbose` | `bool` | No | Controls progress logs. |
 
+Example:
+
 ```python
 result = solve_case_ii_from_outputs(
     n=24,
@@ -437,6 +443,8 @@ print(result["initial_state_sum_mod_m"])
 ```
 
 With an odd composite modulus, pass the factorization explicitly:
+
+Example:
 
 ```python
 result = solve_case_ii_from_outputs(
@@ -479,6 +487,8 @@ Use this when the feedback coefficients are known but the prime modulus is unkno
 | `poly_rows` | `int` | No | Number of reduced rows inspected as candidate relations. |
 | `max_resultants` | `int` | No | Maximum number of resultants used to search for `m`. |
 | `verbose` | `bool` | No | Controls progress logs. |
+
+Example:
 
 ```python
 result = solve_known_coeffs_unknown_modulus_from_outputs(
@@ -529,6 +539,8 @@ Use this when both the prime modulus and the feedback coefficients are unknown.
 | `poly_rows` | `int` | No | Number of reduced rows inspected as candidate annihilating polynomials. |
 | `max_resultants` | `int` | No | Maximum number of resultants used to search for `m`. |
 | `verbose` | `bool` | No | Controls progress logs. |
+
+Example:
 
 ```python
 result = solve_case_iii_from_outputs(
@@ -581,6 +593,8 @@ Use `solve_auto_from_outputs` if you are not sure which case-specific function t
 | `poly_rows`, `max_resultants` | `int` | No | Controls candidate polynomial selection and modulus recovery. |
 | `verbose` | `bool` | No | Controls progress logs. |
 
+Example:
+
 ```python
 result = solve_auto_from_outputs(
     n=24,
@@ -617,6 +631,8 @@ print(result["initial_state_sum_mod_m"])
 
 `generate_sequence` and `truncate_high_bits` are useful for tests, demos, and challenge generation.
 `feedback_coeffs_to_characteristic_coeffs` converts recurrence coefficients into characteristic-polynomial coefficients.
+
+Example:
 
 ```python
 full = generate_sequence(
