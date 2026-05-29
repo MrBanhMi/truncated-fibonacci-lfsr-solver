@@ -69,6 +69,8 @@ examples/
       solve/                         End-to-end solver
 ```
 
+For the full derivation and notation, start from `docs/report_vi.md`.
+
 ## Solver Cases
 
 The API can either solve a specific case or choose the case automatically from the provided parameters.

@@ -1038,9 +1038,7 @@ $$
 Với mỗi vector hệ số $\eta$, ta xét vector tương ứng
 
 $$
-v_{m,y}
-=
-
+v_{m,y}=
 \left(
 \left[2^\ell\sum_{i=0}^{r-1}\eta_iY_i\right]\bmod m,\
 2^\ell\eta_0,\
@@ -1189,8 +1187,7 @@ $$
 D_u^{(i)}(x)=
 \frac{
 F^{(i)}(x)\bmod p^{u+1}
--
-\bigl(f(x)\bmod p^u\bigr)\bigl(G^{(i)}(x)\bmod p^u\bigr)
+-\bigl(f(x)\bmod p^u\bigr)\bigl(G^{(i)}(x)\bmod p^u\bigr)
 }{p^u}
 \pmod p.
 $$
