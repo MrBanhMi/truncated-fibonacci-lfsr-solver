@@ -1,0 +1,7 @@
+services:
+  su_lattice:
+    build: .
+    container_name: su_lattice
+    ports:
+      - "31337:31337"
+    restart: unless-stopped

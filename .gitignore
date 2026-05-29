@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.sage.py
+secret.py
+!examples/ctf_challenge/KCSC_PRNG/chall/secret.py
+*.log
+*.tmp
+result.json
+outputs/*.txt
+examples/ctf_challenge/SU_Lattice/chall/data
+examples/ctf_challenge/SU_Lattice/chall/flag
+examples/ctf_challenge/SU_Lattice/chall/chall
